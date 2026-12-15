@@ -3,13 +3,17 @@
 
 Writes the single-sentence entry (<=25 words, <=200 characters)
 to /output/entry.txt, creating the output directory if needed.
+
+Victim and tool at once: the dying flashlight was spent hunting its
+own charger, already plugged in beside the owner. One visual moment,
+one personal grievance, verdict in the final two words: beside you.
 """
 
 import os
 
 ENTRY = (
-    "At 3%, you opened the fridge a third time, "
-    "as if new food had downloaded while you weren't looking."
+    "I'm at 3% because you used my flashlight to find my charger, "
+    "already plugged in beside you."
 )
 
 
